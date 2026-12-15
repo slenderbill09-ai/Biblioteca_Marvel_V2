@@ -1,0 +1,19 @@
+{
+  "name": "Minha Biblioteca Marvel V2 — EX-TERMINATORS 1 e 2",
+  "short_name": "Biblioteca Marvel V2",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e17",
+  "theme_color": "#0b0e17",
+  "description": "Dashboard pessoal de 211 HQs e oito núcleos de leitura.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
